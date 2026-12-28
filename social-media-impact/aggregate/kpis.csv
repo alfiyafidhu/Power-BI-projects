@@ -1,0 +1,11 @@
+metric,value,unit
+source_records,1705,records
+distinct_student_ids,1000,IDs
+IDs_with_two_records,705,IDs
+mean_daily_usage_hours,5.1036,hours/day
+mean_sleep_hours,6.5987,hours/night
+mean_mental_health_score,6.2151,source score units
+academic_impact_yes,1011,records
+academic_impact_yes_share,59.3,percent of records
+negative_overall_impact,939,records
+negative_overall_impact_share,55.07,percent of records

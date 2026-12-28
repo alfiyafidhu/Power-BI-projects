@@ -1,0 +1,5 @@
+independently_defined_usage_band,records,mean_daily_usage_hours,mean_sleep_hours,mean_mental_health_score,academic_impact_yes_pct,negative_overall_impact_pct
+Under 3 hours,200,2.3435,8.0015,7.998,13.0,0.0
+3 to under 5 hours,624,4.0713,7.3796,6.9518,40.22,26.28
+5 to under 7 hours,602,5.9259,5.9422,5.439,83.39,82.39
+7 hours or more,279,7.6168,5.2631,4.9642,83.15,100.0
