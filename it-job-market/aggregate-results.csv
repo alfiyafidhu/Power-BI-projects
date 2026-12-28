@@ -1,0 +1,88 @@
+question_topic,category,responses,respondent_base,percent_of_respondents,response_type
+In-demand IT roles,Software Developer,31,50,62.0,multiple selections possible
+In-demand IT roles,Web Developer,14,50,28.0,multiple selections possible
+In-demand IT roles,AI/ML Engineer,11,50,22.0,multiple selections possible
+In-demand IT roles,QA / Software Tester,10,50,20.0,multiple selections possible
+In-demand IT roles,Data Analyst,9,50,18.0,multiple selections possible
+In-demand IT roles,Data Scientist,7,50,14.0,multiple selections possible
+In-demand IT roles,Business Analyst,6,50,12.0,multiple selections possible
+In-demand IT roles,Cybersecurity Analyst,6,50,12.0,multiple selections possible
+In-demand IT roles,UI/UX Designer,5,50,10.0,multiple selections possible
+In-demand IT roles,Cloud Engineer,5,50,10.0,multiple selections possible
+Technical skills for freshers,SQL & Database,30,50,60.0,multiple selections possible
+Technical skills for freshers,Python,28,50,56.0,multiple selections possible
+Technical skills for freshers,HTML / CSS & JavaScript,23,50,46.0,multiple selections possible
+Technical skills for freshers,AI / Machine Learning,22,50,44.0,multiple selections possible
+Technical skills for freshers,Git / GitHub,21,50,42.0,multiple selections possible
+Technical skills for freshers,Java,18,50,36.0,multiple selections possible
+Technical skills for freshers,Software Testing,13,50,26.0,multiple selections possible
+Technical skills for freshers,Excel,12,50,24.0,multiple selections possible
+Technical skills for freshers,Power BI / Tableau,9,50,18.0,multiple selections possible
+Technical skills for freshers,Data Analytics,7,50,14.0,multiple selections possible
+Technical skills for freshers,Cybersecurity,6,50,12.0,multiple selections possible
+Technical skills for freshers,Cloud Computing,6,50,12.0,multiple selections possible
+In-demand technologies,AI / Machine Learning,30,50,60.0,multiple selections possible
+In-demand technologies,Python,26,50,52.0,multiple selections possible
+In-demand technologies,Data Science,24,50,48.0,multiple selections possible
+In-demand technologies,JavaScript / React,20,50,40.0,multiple selections possible
+In-demand technologies,SQL,16,50,32.0,multiple selections possible
+In-demand technologies,Cybersecurity,13,50,26.0,multiple selections possible
+In-demand technologies,Java,12,50,24.0,multiple selections possible
+In-demand technologies,Power BI / Tableau,8,50,16.0,multiple selections possible
+In-demand technologies,AWS / Azure / Google Cloud,8,50,16.0,multiple selections possible
+In-demand technologies,Docker / Kubernetes,5,50,10.0,multiple selections possible
+Soft skills,Communication Skills,44,50,88.0,multiple selections possible
+Soft skills,Problem Solving,39,50,78.0,multiple selections possible
+Soft skills,Teamwork,32,50,64.0,multiple selections possible
+Soft skills,Time Management,32,50,64.0,multiple selections possible
+Soft skills,Critical Thinking,30,50,60.0,multiple selections possible
+Soft skills,Decision Making,27,50,54.0,multiple selections possible
+Soft skills,Adaptability,26,50,52.0,multiple selections possible
+Soft skills,Presentation Skills,25,50,50.0,multiple selections possible
+Soft skills,Leadership,22,50,44.0,multiple selections possible
+Soft skills,Creativity,19,50,38.0,multiple selections possible
+Preferred fresher roles,Software Developer / Programmer,34,50,68.0,multiple selections possible
+Preferred fresher roles,Web Developer,16,50,32.0,multiple selections possible
+Preferred fresher roles,Data Analyst,14,50,28.0,multiple selections possible
+Preferred fresher roles,QA / Software Tester,12,50,24.0,multiple selections possible
+Preferred fresher roles,Technical Support / IT Support,12,50,24.0,multiple selections possible
+Preferred fresher roles,Digital Marketing / SEO,10,50,20.0,multiple selections possible
+Preferred fresher roles,Business Analyst,8,50,16.0,multiple selections possible
+Preferred fresher roles,Database / SQL Developer,8,50,16.0,multiple selections possible
+Preferred fresher roles,AI/ML – Entry Level,7,50,14.0,multiple selections possible
+Preferred fresher roles,UI/UX Designer,7,50,14.0,multiple selections possible
+Preferred fresher roles,Cybersecurity – Entry Level,6,50,12.0,multiple selections possible
+Skill gaps,Lack of technical skills,38,50,76.0,multiple selections possible
+Skill gaps,Lack of practical/project experience,32,50,64.0,multiple selections possible
+Skill gaps,Poor communication skills,27,50,54.0,multiple selections possible
+Skill gaps,Lack of problem-solving skills,19,50,38.0,multiple selections possible
+Skill gaps,Lack of industry knowledge,17,50,34.0,multiple selections possible
+Skill gaps,Lack of professional skills,11,50,22.0,multiple selections possible
+Skill gaps,Lack of teamwork,10,50,20.0,multiple selections possible
+Skill gaps,Lack of programming knowledge,8,50,16.0,multiple selections possible
+Skill gaps,Difficulty adapting to new technologies,8,50,16.0,multiple selections possible
+Skill gaps,Lack of data/analytical skills,5,50,10.0,multiple selections possible
+Future skills,AI / Machine Learning,40,50,80.0,multiple selections possible
+Future skills,Generative AI,24,50,48.0,multiple selections possible
+Future skills,Data Science / Data Analytics,22,50,44.0,multiple selections possible
+Future skills,Cybersecurity,20,50,40.0,multiple selections possible
+Future skills,Cloud Computing,18,50,36.0,multiple selections possible
+Future skills,DevOps,15,50,30.0,multiple selections possible
+Future skills,Software Development,13,50,26.0,multiple selections possible
+Future skills,Automation / RPA,10,50,20.0,multiple selections possible
+Future skills,Cloud & Data Engineering,10,50,20.0,multiple selections possible
+Future skills,Business Analytics,9,50,18.0,multiple selections possible
+Recruitment methods,LinkedIn,40,50,80.0,multiple selections possible
+Recruitment methods,Company website,30,50,60.0,multiple selections possible
+Recruitment methods,Job portals,22,50,44.0,multiple selections possible
+Recruitment methods,Employee referrals,19,50,38.0,multiple selections possible
+Recruitment methods,Campus recruitment,5,50,10.0,multiple selections possible
+Technical assessment methods,Technical interview / viva,40,50,80.0,multiple selections possible
+Technical assessment methods,Depends on the job role,16,50,32.0,multiple selections possible
+Technical assessment methods,Aptitude and logic tests,14,50,28.0,multiple selections possible
+Technical assessment methods,Live coding Assessment / Hackathon,11,50,22.0,multiple selections possible
+Technical assessment methods,Take- home assignments / Projects,8,50,16.0,multiple selections possible
+Technical assessment methods,Reviewing Github or personal portfolio,5,50,10.0,multiple selections possible
+Fresher opportunities,Positive responses,38,50,76.0,combined response categories
+Internship opportunities,Positive responses,36,50,72.0,combined response categories
+Certification importance,Positive responses,29,50,58.0,combined response categories
